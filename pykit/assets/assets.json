@@ -3,49 +3,49 @@
     {
       "name": "cache-x86.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/cache-x86.bin",
-      "sha256": "007373e77fdb925117461587479010db10e49ff452d70378f4933747e56b85a5",
+      "sha256": "20f0fe3009fc6958d36935693df087768a257f416f74fac8d7f6a203a82b2698",
       "kind": "loader",
       "optional": false
     },
     {
       "name": "cache-arm.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/cache-arm.bin",
-      "sha256": "776172dc41adf2a73be54a91fd985dfc96d01643d676f49bb0986bcc01053694",
+      "sha256": "018720ec851fc7ad81c72773a7409382f098f5d607233ab18a3db9db64f6c592",
       "kind": "loader",
       "optional": false
     },
     {
       "name": "fetch-x86.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/fetch-x86.bin",
-      "sha256": "c6192210483646183ba344a8d395c0297f8314aa6dde6e0d6113f06453c057f2",
+      "sha256": "f8b231af984572dd17199a1f597b2e668595eb4ef46dbaf22025fa9743f7dcc0",
       "kind": "module",
       "optional": true
     },
     {
       "name": "fetch-arm.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/fetch-arm.bin",
-      "sha256": "23e90350ecb44f235b359992f6d3eec2c6b60797fdfb9e1028c0461427f6fad4",
+      "sha256": "2fc5534c0efec2378d023f17f9a16cc027d145d93bea0e7306c7bb3606dbb9cd",
       "kind": "module",
       "optional": true
     },
     {
       "name": "default.c7",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/default.c7",
-      "sha256": "0308665bf9f21ee978afd72ff05e44c65b01c94171469412a7ceb8a1955bb167",
+      "sha256": "21b4ff9af2c3122837c0a0510ad9b89f718512d9269637f5b5d1a8e4ea73e688",
       "kind": "config",
       "optional": false
     },
     {
       "name": "engine-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/engine-x86.so",
-      "sha256": "d420a50fb32e915dcca5c69a1305153cf18eb5078b2c1e3a51ec5c2ea71a4283",
+      "sha256": "52ba9cc73cc620d13df8d966ed5bc68f47edb4d72fb1f953156b91c05e828e9a",
       "kind": "engine",
       "optional": false
     },
     {
       "name": "engine-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/engine-arm.so",
-      "sha256": "c8a1dfefa2732ea3e81220a1140123a3f86d507bce4e1f30f13f9d296aff3240",
+      "sha256": "c32b7af3429191fe6fc9fdb3bb08c30c08caa44c78f92e493167552eb1ad3b6f",
       "kind": "engine",
       "optional": false
     },
@@ -66,28 +66,28 @@
     {
       "name": "net-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/net-x86.so",
-      "sha256": "3fc27cc4c598473dc4e6a70eea5bfaaf4c9a13cb346d4c6494153a288b259857",
+      "sha256": "ebc62dfe62d34b230ce859b8255bc4873a1dc63f29b5afda08778cc1ca108f7c",
       "kind": "module",
       "optional": true
     },
     {
       "name": "net-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/net-arm.so",
-      "sha256": "0d438eebcb9072f0ad95716107f6571cd4615bdc9dd279d013d8f26d1ca5ccbe",
+      "sha256": "b938b00efb7a93d61868cf93d3bdc0addaa3d7277671fe1606c0522740f06f69",
       "kind": "module",
       "optional": true
     },
     {
       "name": "plain-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/plain-x86.so",
-      "sha256": "e5c8700b8182648df9d8b8c8c665b28d08d16e937b1e968600b54623ea7ff4ea",
+      "sha256": "880be5e243e1a47b6f17f13745c54ae90d43fbfc921056cfe6f42fcebc019b9a",
       "kind": "engine",
       "optional": true
     },
     {
       "name": "plain-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/plain-arm.so",
-      "sha256": "b4305857f670ed4c146717ec4a35787c2113b188587992bda3877bb290e87c23",
+      "sha256": "ce9d5531c5eb579c113f0c8a43daa8b72d7385ab66f0e3b1400ce67639d89698",
       "kind": "engine",
       "optional": true
     }
