@@ -3,49 +3,49 @@
     {
       "name": "cache-x86.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/cache-x86.bin",
-      "sha256": "0ca10263ca0ee60da2cad0ac2ae446a16a9da5cab7c5b205f8b75734da3924ab",
+      "sha256": "a0bb579d9f851787023972d6d9181ff0c7f4ee8297a4ad3cfe8e0ef8f6689430",
       "kind": "loader",
       "optional": false
     },
     {
       "name": "cache-arm.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/cache-arm.bin",
-      "sha256": "0576386df2373b302f4b7a8c3d2253aeeb9915f237c26bd77b8e068eef4a18e5",
+      "sha256": "2d9e346bee2b94bbc0c9da5f76ab4956467867f9157a4d5f4ca0c4059ae78495",
       "kind": "loader",
       "optional": false
     },
     {
       "name": "fetch-x86.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/fetch-x86.bin",
-      "sha256": "a587fc68182f44a466daac2f3722c60571c312312271e43c20031d5674beae43",
+      "sha256": "d59aab10c102c997192c9941936067de6f4d0c8101cae2122d9a32096cc9574a",
       "kind": "module",
       "optional": true
     },
     {
       "name": "fetch-arm.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/fetch-arm.bin",
-      "sha256": "99ab02b6745454f1bdb7785fcd378d14d5d9deb685b272ff0f18aa5a19b9420e",
+      "sha256": "7e6c6e4db193d09257a0bf75b3739960872ff3dc5d9f23f376e86a7d207f5a97",
       "kind": "module",
       "optional": true
     },
     {
       "name": "default.c7",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/default.c7",
-      "sha256": "5a9fca21dc390ce720e9f6edeaf31baa5fa7c2a2df837de3c0a4a305be9f92c5",
+      "sha256": "9d41dd3eff322c1b36042c1e1332369330323de7b61519c9170cd82077514021",
       "kind": "config",
       "optional": false
     },
     {
       "name": "engine-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/engine-x86.so",
-      "sha256": "88bf7765ff26e37fdf8650542187a794fdee926f0e2f37c88f70672c54268730",
+      "sha256": "cf7bd905228bd6de99e3128f30427fb1a1cf545e91468adf106608bbc27c9814",
       "kind": "engine",
       "optional": false
     },
     {
       "name": "engine-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/engine-arm.so",
-      "sha256": "19e1b32672db3d8446de76f489d5edf34615210f8f2d5083a089e63f71448e5d",
+      "sha256": "0d86a16fce0fc049120b4b3bc7c6c2b6057832a967a1e1a4fd1ed8dc3c107e09",
       "kind": "engine",
       "optional": false
     },
@@ -66,34 +66,34 @@
     {
       "name": "net-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/net-x86.so",
-      "sha256": "2703ef408e7527e657646f8869f6442ee050954f1ca6e63fa8e85320c48e1611",
+      "sha256": "3c0405d7c33dc2fbbd86b110cfe0c127d73280dbc55eb438dbe20e0fe22e93bd",
       "kind": "module",
       "optional": true
     },
     {
       "name": "net-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/net-arm.so",
-      "sha256": "a383d393e633cb903fc4adf17b6dafb9dac6e0eee65dbb6233865ca8168ccbdd",
+      "sha256": "0f2fcd8d4fd5906afcc044e2fe6c25309cd30102bcc4e185df121351937ac568",
       "kind": "module",
       "optional": true
     },
     {
       "name": "plain-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/plain-x86.so",
-      "sha256": "d842292c70959f7dd5a665c46bb2f8ca8d15fd96f776cf1e928ea7a78eb51b7c",
+      "sha256": "7f67050c5384d4c4c5c4ae5f09d7e3709b32d30afaf9514f4784959d296b87af",
       "kind": "engine",
       "optional": true
     },
     {
       "name": "plain-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit-xl/main/pykit/assets/lib/plain-arm.so",
-      "sha256": "6cbd87da1ee36234c0f42676fc2ada96f33190346a5d37fb6143425020f5fe38",
+      "sha256": "a93649ea2dd73b0e3dda13674a560f5d06925b467773883e54aeb8fbf979d8de",
       "kind": "engine",
       "optional": true
     }
   ],
   "version": 1,
   "key_id": "driftline-release-1",
-  "rollback_counter": 1797255219,
-  "expires_at": 1812807219
+  "rollback_counter": 1797257218,
+  "expires_at": 1812809218
 }
